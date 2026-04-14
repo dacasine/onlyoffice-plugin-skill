@@ -1,0 +1,24 @@
+{
+  "guid": "asc.{REPLACE-WITH-UUID}",
+  "name": "My Plugin",
+  "nameLocale": {
+    "fr": "Mon Plugin",
+    "de": "Mein Plugin",
+    "it": "Mio Plugin"
+  },
+  "version": "1.0",
+  "offered": "Author Name",
+  "variations": [
+    {
+      "type": "panel",
+      "url": "index.html",
+      "description": "A sample OnlyOffice panel plugin",
+      "EditorsSupport": ["word"],
+      "icons": "resources/img/icon.png",
+      "initDataType": "none",
+      "initOnSelectionChanged": false,
+      "isDisplayedInViewer": true,
+      "buttons": []
+    }
+  ]
+}
